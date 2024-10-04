@@ -38,6 +38,11 @@ Connecting to an existing network involves no more than following the network se
 
 In the P4P protocol, creating a network is the first step towards establishing a decentralized, peer-to-peer environment where nodes can securely exchange data, resources, and value. When a node creates a network, it becomes responsible for defining the network’s fundamental rules and configurations, which all participating nodes will follow.
 
+
+**1. Define Network Settings**
+
+The first step in creating a P4P network is defining the NetworkSettings.
+**Example:**
 ```ts
 {
   name: "Private Research Network",
@@ -45,10 +50,6 @@ In the P4P protocol, creating a network is the first step towards establishing a
   netmask: ["192.168.10.0/24"]
 }
 ```
-
-**1. Define Network Settings**
-
-The first step in creating a P4P network is defining the NetworkSettings.
 
 **2. Upload Network Settings to IPFS**
 
