@@ -1,6 +1,6 @@
 A network in the context of P4P represents a collection of interconnected P4P nodes that adhere to a shared set of configurations. These configurations define the behavior of the nodes, and the specific conditions under which they can exchange data and value with other nodes.
 
-A network represents a collection of interconnected p4p nodes, sharing specific configuration settings. A node can decide whether to create or to connect to an existing network.  Ultimately, a network is just a set of rules that define how the nodes inside should behave, and with which other nodes they are able to connect.
+Ultimately, a network is just a set of rules that define how the nodes inside should behave, and with which other nodes they are able to connect.
 
 At its core, a P4P network is defined by its ruleset. These rules dictate how the nodes behave, how they interact with one another, and which nodes are authorized to communicate within the network. These rules can also be designed to determine the level of trust between nodes—whether the network operates in a permissionless, open environment where any node can join, or in a permissioned environment where only selected nodes can participate, enhancing security and control.
 
