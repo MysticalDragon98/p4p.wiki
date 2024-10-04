@@ -1,4 +1,4 @@
-# Networks
+# What's a P4P Network?
 
 A network in the context of P4P represents a collection of interconnected P4P nodes that adhere to a shared set of configurations. These configurations define the behavior of the nodes, and the specific conditions under which they can exchange data and value with other nodes.
 
@@ -6,7 +6,7 @@ A network represents a collection of interconnected p4p nodes, sharing specific 
 
 At its core, a P4P network is defined by its ruleset. These rules dictate how the nodes behave, how they interact with one another, and which nodes are authorized to communicate within the network. These rules can also be designed to determine the level of trust between nodes—whether the network operates in a permissionless, open environment where any node can join, or in a permissioned environment where only selected nodes can participate, enhancing security and control.
 
-## Network Settings
+# Network Settings
 
 Every P4P network is uniquely identified by a networkId, which serves as the primary identifier for the network within the P4P ecosystem. This networkId ensures that each network can be distinguished from others, even if they share similar configurations or purposes.
 
@@ -26,12 +26,12 @@ type NetworkSetting = {
 | **salt** | The salt is a unique value used to further differentiate this network from others, even when they share similar settings. | Yes |
 | **netmask** | The netmask is an array of IP ranges expressed as strings. These define which IP addresses are allowed to connect to the network. | Yes |
 
-## Network ID
+# Network ID
 In the P4P protocol, the networkId is represented as a **Decentralized Identifier (DID)**, specifically formatted as Network(cid). This structure makes the networkId not only a unique identifier but also a pointer to crucial network metadata stored in a decentralized manner via IPFS.
 
 The CID is an immutable, cryptographic hash that references the content (in this case, the network settings) stored on the IPFS network. This ensures that the settings are tamper-proof, verifiable, and universally accessible by nodes within the P4P network. Since IPFS is a decentralized storage system, storing the network settings as an IPFS CID guarantees that no single party controls the data, preserving the decentralized nature of the P4P protocol.
 
-## Connecting to an existing network
+# Connecting to an existing network
 
 Connecting to an existing network involves several steps to ensure that the node adheres to the network’s specific configuration and security rules. To connect to an existing P4P network, the node first needs the networkId.
 
@@ -39,7 +39,7 @@ Once the networkId is acquired, the node retrieves the network settings stored i
 Then you are able to communicate with nodes within the network as long as you follow the rules defined in the NetworkSettings.
 
 
-## Setting up a network
+# Setting up a network
 
 In the P4P protocol, creating a network is the first step towards establishing a decentralized, peer-to-peer environment where nodes can securely exchange data, resources, and value. When a node creates a network, it becomes responsible for defining the network’s fundamental rules and configurations, which all participating nodes will follow.
 
