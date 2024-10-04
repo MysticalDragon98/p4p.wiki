@@ -11,7 +11,7 @@ Every P4P network is uniquely identified by a networkId, which serves as the pri
 In addition to the networkId, each network contains a NetworkSettings object that defines the specific rules and configurations the nodes must follow. This object ensures that the behavior of the nodes within the network remains consistent and adheres to the intended parameters. The NetworkSettings schema follows the structure below:
 
 ```ts
-type NetworkSetting = {
+type NetworkSettings = {
   name: string; // Custom Name for the network
   salt: string; // Custom Salt to differentiate it from other networks
   netmask: string[]; // Rules of which range of ips can connect to this network
@@ -31,10 +31,7 @@ The CID is an immutable, cryptographic hash that references the content (in this
 
 # Connecting to an existing network
 
-Connecting to an existing network involves several steps to ensure that the node adheres to the network’s specific configuration and security rules. To connect to an existing P4P network, the node first needs the networkId.
-
-Once the networkId is acquired, the node retrieves the network settings stored in IPFS using the CID from the `networkId`.
-Then you are able to communicate with nodes within the network as long as you follow the rules defined in the NetworkSettings.
+Connecting to an existing network involves no more than following the network settings rules and sending the right `networkId` to the peers you want to communicate with.  To connect to an existing network, you just need to have at hand the `networkId`, with that you are later able to fetch the NetworkSetting directly from your node's knownPeers.
 
 
 # Setting up a network
